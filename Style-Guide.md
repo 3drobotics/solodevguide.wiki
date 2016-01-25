@@ -2,6 +2,7 @@
 
 This is the style guide for the [Solo Dev Guide](http://dev.3dr.com/). The instructions are intended as general guidance for contributors.
 
+1. Target audience is primarily external developers wanting to create dronekit apps, smartshots and/or hardware accessories for Solo. Internal developers are a secondary audience who should be supported if possible without compromising quality for external developers.
 1. Use US English
 1. Use SI (metric) units for text and images.
 
